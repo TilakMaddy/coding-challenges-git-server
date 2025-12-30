@@ -1,0 +1,10 @@
+{
+  "id": "challenge-1",
+  "name": "FizzBuzz Implementation",
+  "description": "Implement the classic FizzBuzz function. For each number: return 'Fizz' if divisible by 3, 'Buzz' if divisible by 5, 'FizzBuzz' if divisible by both, or the number as a string otherwise.",
+  "testCommand": "npx jest",
+  "testTimeout": 30000,
+  "requiredFiles": ["src/fizzbuzz.ts"],
+  "passMessage": "Congratulations! You've solved the FizzBuzz challenge! Your implementation is correct.",
+  "failMessage": "Not quite right. Review the failing tests above and try again. Remember: divisible by 3 = 'Fizz', divisible by 5 = 'Buzz', divisible by both = 'FizzBuzz'"
+}
